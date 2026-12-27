@@ -62,14 +62,19 @@ Like Jon Snow, I believe in preparation, persistence, and standing strong when c
 
 ## ⚔️ The Kingdoms I've Built
 
-Here are some of my projects:
+---
 
-| Project | Description |
-|---|---|
-| Project 01 | [Add project description] |
-| Project 02 | [Add project description] |
-| Project 03 | [Add project description] |
+## ⚔️ The Kingdoms I've Built
 
+<p align="center">
+  <a href="https://github.com/susmandyy/AIR-GAURD">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=susmandyy&repo=AIR-GAURD&theme=tokyonight&hide_border=true" />
+  </a>
+
+  <a href="https://github.com/susmandyy/airguard-app">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=susmandyy&repo=airguard-app&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
 ---
 
 ## 📜 The Maester's Records
