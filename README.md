@@ -1,17 +1,10 @@
 # 🐺 MANDAR MADKE
 
 <p align="center">
-  <img src="assets/jon-snow-banner.png" width="100%" alt="Jon Snow - The North"/>
+  <img src="./assets/jon-snow-banner.png"
+       width="100%"
+       alt="Jon Snow - The North"/>
 </p>
-
-<h3 align="center">
-  ❄️ THE NORTH REMEMBERS · THE CODE NEVER FORGETS 🐉
-</h3>
-
-<p align="center">
-  <b>Developer | Technology Explorer | Problem Solver</b>
-</p>
-
 ---
 
 ## 🏰 About Me
