@@ -2,9 +2,9 @@
 
 ### Data Science Student | AI & Software Development
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Building+projects+and+learning;Turning+ideas+into+real+applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Exploring+Artificial+Intelligence;Building+projects+and+learning;Turning+ideas+into+real+applications)" alt="Typing SVG" />
-\</p>
+<p align="center">
+  Exploring AI • Building Projects • Learning Every Day
+</p>
 
 I'm an engineering student specialising in **Data Science**, interested in Artificial Intelligence, software development, and building practical applications.
 
