@@ -5,7 +5,7 @@
 <h1 align="center">🐺 MANDAR MADKE | THE NORTH</h1>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SUSMANDYY/SUSMANDYY/main/asset/winter-banner.png." width="100%" alt="Winter Banner"/>
+  <img src="https://raw.githubusercontent.com/SUSMANDYY/SUSMANDYY/main/asset/winter-banner.png" width="100%" alt="Winter Banner"/>
 </p>
 
 <p align="center">
