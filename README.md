@@ -25,22 +25,34 @@ Like Jon Snow, I believe in preparation, persistence, and standing strong when c
 
 ## 🐉 The Dragonstone Arsenal
 
-**Languages**
+## 🐉 The Dragonstone Arsenal
+
+### ⚔️ Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css,sql"/>
+</p>
+
+### 🛠️ Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma"/>
+</p>
+
+### 🧠 Frameworks & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,flask,fastapi,tensorflow,mysql,mongodb"/>
+</p>
+
+### 📊 Data Science & AI
+
 - Python
-- Java
-- JavaScript
-- SQL
-
-**Development Tools**
-- Git & GitHub
-- VS Code
-- Jupyter Notebook
-
-**Technologies**
-- [Add your actual frameworks]
-- [Add your actual libraries]
-- [Add your actual platforms]
-
+- NumPy
+- Pandas
+- Matplotlib
+- Machine Learning
+- Artificial Intelligence
 ---
 
 ## ⚔️ The Kingdoms I've Built
