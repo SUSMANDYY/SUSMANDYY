@@ -26,7 +26,7 @@ Like Jon Snow, I believe in preparation, persistence, and standing strong when c
 
 ---
 
-## 🐉 The Dragonstone Arsenal
+
 
 ## 🐉 The Dragonstone Arsenal
 
