@@ -5,13 +5,12 @@
 <h1 align="center">🐺 MANDAR MADKE | THE NORTH</h1>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/susmandyy/susmandyy/main/assets/winter-banner.png" width="100%" alt="Winter Banner"/>
+  <img src="[https://raw.githubusercontent.com/susmandyy/susmandyy/main/assets/winter-banner.png](https://raw.githubusercontent.com/SUSMANDYY/SUSMANDYY/main/asset/winter-banner.png)" width="100%" alt="Winter Banner"/>
 </p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Cinzel&size=24&duration=3000&pause=1000&color=7DB9E8&center=true&vCenter=true&width=650&lines=Welcome+to+my+realm;The+North+Remembers;Building+my+kingdom+one+commit+at+a+time" alt="Typing animation"/>
 </p>
-
 
 
 
