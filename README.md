@@ -28,7 +28,7 @@ I'm **Mandar Madke**, a developer passionate about technology, software developm
 
 Like the North, I believe in discipline, persistence, loyalty, and continuous improvement.
 
-- 🔭 Currently working on: [Your current project]
+
 - 🌱 Currently learning: Python, AI, Machine Learning and Web Development
 - 💻 Interested in: Software Development, Data Science and AI
 - ⚔️ Mission: Building meaningful projects and becoming a better engineer.
