@@ -1,6 +1,6 @@
 # 🐺 MANDAR MADKE | THE NORTH
 
-# 🐺 MANDAR MADKE | THE NORTH
+
 
 <p align="center">
   <img src="./assets/winter-banner.png"
