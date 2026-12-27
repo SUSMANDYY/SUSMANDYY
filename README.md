@@ -74,18 +74,19 @@ Here are some of my projects:
 
 ---
 
-## 📜 The Maester's Records - The Knowledge of Power
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=susmandyy&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=susmandyy\&show_icons=true\&theme=tokyonight\&hide_border=true)"        width="48%" alt="GitHub Statistics"/> \</p>
+## 📜 The Maester's Records — The Knowledge of Power
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=susmandyy&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=susmandyy\&layout=compact\&theme=tokyonight\&hide_border=true)"        width="48%" alt="Most Used Languages"/> \</p>
+![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=susmandyy&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=susmandyy&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=susmandyy\&theme=tokyonight\&hide_border=true)"
-&#x20;      width="70%" alt="GitHub Contribution Streak"/>
-\</p>
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=susmandyy&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Contribution Streak](https://streak-stats.demolab.com?user=susmandyy&theme=tokyonight&hide_border=true)
 
 ---
+
+**Every commit writes another page in my journey.**
+
 
 **Every commit writes another page in my journey.**
 
