@@ -2,9 +2,11 @@
 <h1 align="center">🐺 MANDAR MADKE | THE NORTH</h1>
 
 <p align="center">
-  <img src="./assets/winter-banner.jpg"
-       width="100%"
-       alt="Winterfell Banner"/>
+  <img
+    src="assets/winter-banner.png"
+    width="100%"
+    alt="Winter Banner - The North"
+  />
 </p>
 
 <p align="center">
