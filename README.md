@@ -1,14 +1,15 @@
 
 
 
-# 🐺 MANDAR MADKE | THE NORTH
+
+<h1 align="center">🐺 MANDAR MADKE | THE NORTH</h1>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/susmandyy/susmandyy/main/assets/Moonlit%20Guardians%20Over%20the%20Frostbound%20Fortress.png" width="100%" alt="The North - Winter Banner">
+  <img src="https://raw.githubusercontent.com/susmandyy/susmandyy/main/assets/winter-banner.png" width="100%" alt="Winter Banner"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=24&duration=3000&pause=1000&color=7DB9E8&center=true&vCenter=true&width=650&lines=Welcome+to+my+realm;Developer+%7C+Problem+Solver;The+North+Remembers." alt="Typing animation">
+  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&size=24&duration=3000&pause=1000&color=7DB9E8&center=true&vCenter=true&width=650&lines=Welcome+to+my+realm;The+North+Remembers;Building+my+kingdom+one+commit+at+a+time" alt="Typing animation"/>
 </p>
 
 
