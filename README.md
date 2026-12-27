@@ -1,15 +1,16 @@
 # 🐺 MANDAR MADKE | THE NORTH
 
-![Winterfell Banner](assets/winter-banner.png)
+# 🐺 MANDAR MADKE | THE NORTH
 
 <p align="center">
-  <img
-    src="./assets/winter-banner.png"
-    width="100%"
-    alt="The North - Winter Banner"
-  />
+  <img src="./assets/winter-banner.png"
+       width="100%"
+       alt="The North - Winter Banner"/>
 </p>
----
+
+<p align="center">
+  <!-- Your typing animation goes here -->
+</p>
 
 ## 🏰 ABOUT THE LORD OF THE NORTH
 
