@@ -1,13 +1,19 @@
 
+
 <h1 align="center">🐺 MANDAR MADKE | THE NORTH</h1>
 
 <p align="center">
   <img
-    src="assets/Moonlit Guardians Over the Frostbound Fortress.png"
+    src="./assets/winter-banner.png"
     width="100%"
     alt="Winter Banner - The North"
   />
 </p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=24&duration=3000&pause=1000&color=7DB9E8&center=true&vCenter=true&width=650&lines=Welcome+to+my+realm;Developer+%7C+Problem+Solver;Building+the+future;The+North+Remembers." alt="Typing animation"/>
+</p>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=24&duration=3000&pause=1000&color=7DB9E8&center=true&vCenter=true&width=650&lines=Welcome+to+my+realm;Developer+%7C+Problem+Solver;Building+the+future%2C+one+commit+at+a+time;The+North+Remembers." alt="Typing animation"/>
