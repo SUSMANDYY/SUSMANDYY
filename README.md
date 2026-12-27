@@ -3,7 +3,7 @@
 
 <p align="center">
   <img
-    src="./assets/jon-snow-banner.png"
+    src="https://raw.githubusercontent.com/SUSMANDYY/SUSMANDYY/main/assets/jon-snow-banner.jpg"
     width="100%"
     alt="Jon Snow - The North"
   />
