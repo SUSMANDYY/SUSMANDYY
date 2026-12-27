@@ -1,54 +1,54 @@
+# 🐺 MANDAR MADKE | THE NORTH
 
-# 🐺 MANDAR MADKE
+![Winterfell Banner](assets/winter-banner.png)
 
 <p align="center">
-  <img src="./assets/jon-snow-banner.jpg"
-       width="100%"
-       alt="Jon Snow - The North"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=24&duration=3000&pause=1000&color=7DB9E8&center=true&vCenter=true&width=650&lines=Welcome+to+my+realm;Developer+%7C+Problem+Solver;Building+the+future%2C+one+commit+at+a+time;The+North+Remembers." alt="Typing animation" />
+</p>
+
+<p align="center">
+  <b>⚔️ Developer | Technology Explorer | Lifelong Learner ⚔️</b>
 </p>
 
 ---
 
-
-## 🏰 About Me
+## 🏰 ABOUT THE LORD OF THE NORTH
 
 Greetings, traveller!
 
-I'm Mandar, a developer passionate about exploring technology, building projects, solving problems, and continuously learning.
+I'm **Mandar Madke**, a developer passionate about technology, software development, artificial intelligence, and solving real-world problems.
 
-Like Jon Snow, I believe in preparation, persistence, and standing strong when challenges arise.
+Like the North, I believe in discipline, persistence, loyalty, and continuous improvement.
 
 - 🔭 Currently working on: [Your current project]
-- 🌱 Currently learning: [Your technologies]
-- 💻 Interested in: Software Development, AI, Data Science
-- 🎯 Goal: Build meaningful projects and become a better engineer.
-- ⚔️ Motto: The journey matters more than the throne.
+- 🌱 Currently learning: Python, AI, Machine Learning and Web Development
+- 💻 Interested in: Software Development, Data Science and AI
+- ⚔️ Mission: Building meaningful projects and becoming a better engineer.
+- ❄️ Motto: The North Remembers.
 
 ---
 
-
-
-## 🐉 The Dragonstone Arsenal
+## 🐉 THE DRAGONSTONE ARSENAL
 
 ### ⚔️ Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css,sql"/>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css,mysql" />
 </p>
 
 ### 🛠️ Development Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,jupyter" />
 </p>
 
 ### 🧠 Frameworks & Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,flask,fastapi,tensorflow,mysql,mongodb"/>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,flask,fastapi,tensorflow,mongodb" />
 </p>
 
-### 📊 Data Science & AI
+### 📊 Data Science & Artificial Intelligence
 
 - Python
 - NumPy
@@ -56,53 +56,64 @@ Like Jon Snow, I believe in preparation, persistence, and standing strong when c
 - Matplotlib
 - Machine Learning
 - Artificial Intelligence
----
 
 ---
 
-## ⚔️ The Kingdoms I've Built
+## ⚔️ THE KINGDOMS I'VE BUILT
 
-
-
-Here are some of my projects:
+Here are some of my projects and experiments.
 
 | Project | Description | Technology |
 |---|---|---|
-| AIR-GUARD | Air quality monitoring and prediction | Python |
+| [AIR-GUARD](https://github.com/susmandyy/airguard-app) | Air quality monitoring and related application | Python |
 | Project 02 | Add your project description | Add technology |
 | Project 03 | Add your project description | Add technology |
 
 ---
 
+## 📜 THE MAESTER'S RECORDS
 
-## 📜 The Maester's Records — The Knowledge of Power
+### GitHub Statistics
 
-![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=susmandyy&show_icons=true&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=susmandyy&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=susmandyy&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Most Used Languages"/>
+</p>
 
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=susmandyy&layout=compact&theme=tokyonight&hide_border=true)
+### Contribution Streak
 
-![GitHub Contribution Streak](https://streak-stats.demolab.com?user=susmandyy&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=susmandyy&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Contribution Streak"/>
+</p>
+
+### Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=susmandyy&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
+</p>
 
 ---
 
-
-
-## ❄️ Beyond the Wall
+## ❄️ BEYOND THE WALL
 
 Always exploring new technologies, improving my skills, and taking on new challenges.
 
-**Currently building my own kingdom, one commit at a time.**
+**The journey continues. Every commit builds the kingdom.**
 
 ---
 
-## 🤝 Join the Great Council
+## 🤝 JOIN THE GREAT COUNCIL
 
 <p align="center">
   <a href="https://github.com/susmandyy">
-    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
+    <img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
 <p align="center">
-  <i>Winter is Coming. But so is the next commit.</i>
+  <i>"Winter is Coming. But so is the next commit."</i>
+</p>
+
+<p align="center">
+  🐺 THE NORTH REMEMBERS 🐺
 </p>
