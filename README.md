@@ -1,51 +1,96 @@
-# Hey, I'm Mandar 👋
-
-### Data Science Student | AI & Software Development
+# 🐺 MANDAR MADKE
 
 <p align="center">
-  Exploring AI • Building Projects • Learning Every Day
+  <img src="assets/jon-snow-banner.png" width="100%" alt="Jon Snow - The North"/>
 </p>
 
-I'm an engineering student specialising in **Data Science**, interested in Artificial Intelligence, software development, and building practical applications.
+<h3 align="center">
+  ❄️ THE NORTH REMEMBERS · THE CODE NEVER FORGETS 🐉
+</h3>
 
-I enjoy learning new technologies, experimenting with ideas, and improving my skills by building projects.
-
----
-
-## 🚀 About Me
-
-- 🎓 Engineering student in Data Science
-- 🤖 Exploring AI, Machine Learning and intelligent applications
-- 💻 Interested in Python, web development and software engineering
-- 🧠 Learning Data Structures and Algorithms
-- 🛠️ Building projects and experimenting with new technologies
-
-## 🧩 Featured Projects
-
-| Project                                                                  | Description                                                  |
-| ------------------------------------------------------------------------ | ------------------------------------------------------------ |
-| [SatyaScan](https://github.com/Mandar69/Satyascan)                       | Packaging-label analysis and compliance-checking prototype   |
-| [Library AI Assistant](https://github.com/Mandar69/Library-AI-Assistant) | AI-powered assistant for academic research and library tasks |
-| [AirGuard](https://github.com/Mandar69/airguard-app)                     | Air-quality monitoring and awareness prototype               |
-| [PaisaPal](https://github.com/Mandar69/PaisaPal)                         | Personal expense-tracking application prototype              |
-| [Snipzy](https://github.com/Mandar69/snipzy-pre-launch)                  | Landing page for an AI gaming-video highlights concept       |
-
-## ⚡ Technologies & Tools
-
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,cpp,java,html,css,js,react,flask,fastapi,git,github,vscode](https://skillicons.dev/icons?i=python,cpp,java,html,css,js,react,flask,fastapi,git,github,vscode)" /> \</p>
-
-## 📊 GitHub Stats
-
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Mandar69&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Mandar69\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Mandar69&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Mandar69\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
-
-## 🌱 Currently
-
-- Exploring Artificial Intelligence and Machine Learning
-- Improving my development and problem-solving skills
-- Working on projects that solve practical problems
+<p align="center">
+  <b>Developer | Technology Explorer | Problem Solver</b>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Learn. Build. Experiment. Repeat.\</i>
-\</p>
+## 🏰 About Me
+
+Greetings, traveller!
+
+I'm Mandar, a developer passionate about exploring technology, building projects, solving problems, and continuously learning.
+
+Like Jon Snow, I believe in preparation, persistence, and standing strong when challenges arise.
+
+- 🔭 Currently working on: [Your current project]
+- 🌱 Currently learning: [Your technologies]
+- 💻 Interested in: Software Development, AI, Data Science
+- 🎯 Goal: Build meaningful projects and become a better engineer.
+- ⚔️ Motto: The journey matters more than the throne.
+
+---
+
+## 🐉 The Dragonstone Arsenal
+
+**Languages**
+- Python
+- Java
+- JavaScript
+- SQL
+
+**Development Tools**
+- Git & GitHub
+- VS Code
+- Jupyter Notebook
+
+**Technologies**
+- [Add your actual frameworks]
+- [Add your actual libraries]
+- [Add your actual platforms]
+
+---
+
+## ⚔️ The Kingdoms I've Built
+
+Here are some of my projects:
+
+| Project | Description |
+|---|---|
+| Project 01 | [Add project description] |
+| Project 02 | [Add project description] |
+| Project 03 | [Add project description] |
+
+---
+
+## 📜 The Maester's Records
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=susmandyy&show_icons=true&theme=dark&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=susmandyy&layout=compact&theme=dark&hide_border=true" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=susmandyy&theme=dark&hide_border=true" width="70%" />
+</p>
+
+---
+
+## ❄️ Beyond the Wall
+
+Always exploring new technologies, improving my skills, and taking on new challenges.
+
+**Currently building my own kingdom, one commit at a time.**
+
+---
+
+## 🤝 Join the Great Council
+
+<p align="center">
+  <a href="https://github.com/susmandyy">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>Winter is Coming. But so is the next commit.</i>
+</p>
