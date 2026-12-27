@@ -3,7 +3,7 @@
 
 <p align="center">
   <img
-    src="assets/winter-banner.png"
+    src="assets/Moonlit Guardians Over the Frostbound Fortress.png"
     width="100%"
     alt="Winter Banner - The North"
   />
