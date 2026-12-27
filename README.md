@@ -1,10 +1,14 @@
 # 🐺 MANDAR MADKE
 
+
 <p align="center">
-  <img src="assets/jon-snow-banner.png"
-       width="100%"
-       alt="Jon Snow - The North"/>
+  <img
+    src="./assets/jon-snow-banner.png"
+    width="100%"
+    alt="Jon Snow - The North"
+  />
 </p>
+
 ---
 
 ## 🏰 About Me
