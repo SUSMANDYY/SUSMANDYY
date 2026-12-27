@@ -85,10 +85,7 @@ Here are some of my projects:
 
 ---
 
-**Every commit writes another page in my journey.**
 
-
-**Every commit writes another page in my journey.**
 
 ## ❄️ Beyond the Wall
 
