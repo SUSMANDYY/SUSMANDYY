@@ -64,13 +64,15 @@ Here are some of my projects:
 
 ## 📜 The Maester's Records
 
+## 📜 The Maester's Records
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=susmandyy&show_icons=true&theme=dark&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=susmandyy&layout=compact&theme=dark&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=susmandyy&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=susmandyy&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Most used languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=susmandyy&theme=dark&hide_border=true" width="70%" />
+  <img src="https://streak-stats.demolab.com?user=susmandyy&theme=tokyonight&hide_border=true" width="70%" alt="GitHub contribution streak"/>
 </p>
 
 ---
