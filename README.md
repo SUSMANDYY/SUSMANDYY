@@ -2,11 +2,9 @@
 # 🐺 MANDAR MADKE
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/SUSMANDYY/SUSMANDYY/main/assets/jon-snow-banner.jpg"
-    width="100%"
-    alt="Jon Snow - The North"
-  />
+  <img src="./assets/jon-snow-banner.jpg"
+       width="100%"
+       alt="Jon Snow - The North"/>
 </p>
 
 ---
@@ -60,41 +58,38 @@ Like Jon Snow, I believe in preparation, persistence, and standing strong when c
 - Artificial Intelligence
 ---
 
-## ⚔️ The Kingdoms I've Built
-
 ---
 
 ## ⚔️ The Kingdoms I've Built
 
-<p align="center">
-  <a href="https://github.com/susmandyy/AIR-GAURD">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=susmandyy&repo=AIR-GAURD&theme=tokyonight&hide_border=true" />
-  </a>
 
-  <a href="https://github.com/susmandyy/airguard-app">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=susmandyy&repo=airguard-app&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
----
 
-## 📜 The Maester's Records
+Here are some of my projects:
 
-## 📜 The Maester's Records
+| Project | Description | Technology |
+|---|---|---|
+| AIR-GUARD | Air quality monitoring and prediction | Python |
+| Project 02 | Add your project description | Add technology |
+| Project 03 | Add your project description | Add technology |
 
 ---
 
 ## 📜 The Maester's Records
 
 <p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=susmandyy&theme=tokyonight&hide_border=true"
-    width="75%"
-    alt="GitHub Contribution Streak"
-  />
+  <img src="https://github-readme-stats.vercel.app/api?username=susmandyy&show_icons=true&theme=tokyonight&hide_border=true"
+       width="48%"
+       alt="GitHub statistics"/>
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=susmandyy&layout=compact&theme=tokyonight&hide_border=true"
+       width="48%"
+       alt="Most used languages"/>
 </p>
 
 <p align="center">
-  <i>Every contribution writes another page in history.</i>
+  <img src="https://streak-stats.demolab.com?user=susmandyy&theme=tokyonight&hide_border=true"
+       width="70%"
+       alt="GitHub contribution streak"/>
 </p>
 
 ---
