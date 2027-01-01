@@ -1,91 +1,74 @@
+<div align="center">
 
+<img src="assets/banner.svg" width="100%" alt="Mandar Madke">
 
-<h1 align="center">🖍️ HEY! I'M MANDAR MADKE 👋</h1>
-<h3 align="center">A developer who loves building things — Shinchan style! 😜</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Comic+Neue&weight=700&size=26&color=E63946&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Mandar+%F0%9F%91%8B;Learning+AI+and+Machine+Learning;Building+one+project+at+a+time" alt="Typing introduction">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Comic+Neue&weight=700&size=24&duration=2800&pause=900&color=FF6B35&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Building+cool+things+with+code;Learning%2C+creating%2C+and+improving;Keep+coding+and+stay+curious!" alt="Typing animation" />
-</p>
+</div>
 
----
+## 🖍️ About Me
 
-## 👦 About Me
+- 🎓 Second-year B.Tech Data Science student at MIT Academy of Engineering, Pune
+- 🌱 Learning Python, AI, Machine Learning and Web Development
+- 🎯 Interested in software development, data science and AI
 
-Hi, I'm **Mandar Madke**!
+## 🎒 My Toolbox
 
-- 💻 Interested in software development and emerging technologies.
-- 🚀 I enjoy turning ideas into practical projects.
-- 🌱 Always learning, experimenting, and improving.
-- 🎯 My goal: build useful technology and become a better developer.
-- 😄 Life motto: Work hard, have fun, and keep creating!
+**Languages**
 
----
+<img src="https://skillicons.dev/icons?i=py" alt="py">
 
-## 🛠️ Technologies I've Used
+**Frameworks and libraries**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,flask,react,vite,nextjs,ts,js,html,css,tailwind,sqlite,mysql,git,github" alt="Technologies used in my projects" />
-</p>
+<img src="https://skillicons.dev/icons?i=flask" alt="flask">
+Chart.js · Leaflet
 
----
+**Tools**
 
-## 🚀 My Projects
+<img src="https://skillicons.dev/icons?i=git,github" alt="git,github">
 
-### 🌿 [AirGuard](https://github.com/susmandyy/airguard-app)
-An air-quality monitoring and exposure recommendation prototype for Indian cities. Includes AQI information, trend estimates, maps, and an exposure planner.
+**Database**
 
-**Tech:** Python · Flask · Chart.js · Leaflet · SQLite
+<img src="https://skillicons.dev/icons?i=sqlite" alt="sqlite">
 
-### 🛡️ [SatyaScan](https://github.com/susmandyy/Satyascan)
-An AI-powered packaging-label compliance project focused on India's Legal Metrology (Packaged Commodities) Rules, 2011.
+**AI and Data Science**
 
-### ✂️ [Snipzy](https://github.com/susmandyy/snipzy-pre-launch)
-A pre-launch landing page for an AI tool that helps creators find the best moments in long gaming streams and videos for Shorts and Reels.
+NumPy · Pandas · Matplotlib · Machine Learning
 
-**Tech:** Next.js · TypeScript · Tailwind CSS · Framer Motion
+## 🚀 Featured Projects
 
-### 💰 [PaisaPal](https://github.com/susmandyy/PaisaPal)
-A personal expense-tracker prototype designed with college students in India in mind.
+<div align="center">
+<a href="https://github.com/susmandyy/airguard-app"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=susmandyy&repo=airguard-app&bg_color=FFF8E7&title_color=E63946&text_color=222222&icon_color=FF8C00&border_color=FFC300" alt="airguard-app"></a>
+<a href="https://github.com/susmandyy/Satyascan"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=susmandyy&repo=Satyascan&bg_color=FFF8E7&title_color=E63946&text_color=222222&icon_color=FF8C00&border_color=FFC300" alt="Satyascan"></a>
+<a href="https://github.com/susmandyy/snipzy-pre-launch"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=susmandyy&repo=snipzy-pre-launch&bg_color=FFF8E7&title_color=E63946&text_color=222222&icon_color=FF8C00&border_color=FFC300" alt="snipzy-pre-launch"></a>
+<a href="https://github.com/susmandyy/PaisaPal"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=susmandyy&repo=PaisaPal&bg_color=FFF8E7&title_color=E63946&text_color=222222&icon_color=FF8C00&border_color=FFC300" alt="PaisaPal"></a>
+<a href="https://github.com/susmandyy/Library-AI-Assistant"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=susmandyy&repo=Library-AI-Assistant&bg_color=FFF8E7&title_color=E63946&text_color=222222&icon_color=FF8C00&border_color=FFC300" alt="Library-AI-Assistant"></a>
+<a href="https://github.com/susmandyy/krishi-seva"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=susmandyy&repo=krishi-seva&bg_color=FFF8E7&title_color=E63946&text_color=222222&icon_color=FF8C00&border_color=FFC300" alt="krishi-seva"></a>
+</div>
 
-**Tech:** React · Vite · Tailwind CSS
+**AirGuard** is an air-quality monitoring and exposure recommendation prototype for Indian cities.
 
----
+## 📦 More Repositories
 
-## 📚 More Repositories
-
-- [Library AI Assistant](https://github.com/susmandyy/Library-AI-Assistant)
-- [Krishi Seva](https://github.com/susmandyy/krishi-seva)
-- [Eds- — Academic Resources](https://github.com/susmandyy/Eds-)
+- [Eds](https://github.com/susmandyy/Eds-)
 - [Portfolio](https://github.com/susmandyy/PORTFOLIO)
 
----
+## 📊 GitHub Statistics
 
-## 📊 My GitHub
+<img src="https://github-readme-stats.vercel.app/api?username=susmandyy&show_icons=true&bg_color=FFF8E7&title_color=E63946&text_color=222222&icon_color=FF8C00&border_color=FFC300" alt="GitHub stats">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=susmandyy&show_icons=true&theme=vue-dark&hide_border=true" width="48%" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=susmandyy&layout=compact&theme=vue-dark&hide_border=true" width="48%" alt="Most used languages" />
-</p>
+## 🔥 Contribution Streak
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=susmandyy&theme=vue-dark&hide_border=true" width="70%" alt="GitHub contribution streak" />
-</p>
+<img src="https://streak-stats.demolab.com?user=susmandyy&background=FFF8E7&ring=E63946&fire=FF8C00&currStreakLabel=E63946&border=FFC300" alt="Streak">
 
----
+## 📈 Activity Graph
 
-## 🤝 Let's Connect!
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=susmandyy&bg_color=FFF8E7&color=222222&line=E63946&point=FF8C00&area=true" width="100%" alt="Activity graph">
 
-<p align="center">
-  <a href="https://github.com/susmandyy">
-    <img src="https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
-  </a>
-</p>
+## 🐍 Contribution Snake
 
-<p align="center">
-  <b>🌟 Keep learning. Keep building. Keep smiling! 🌟</b>
-</p>
+<img src="https://raw.githubusercontent.com/susmandyy/SUSMANDYY/output/snake.svg" width="100%" alt="Contribution snake">
 
-<p align="center">
-  <i>“A little fun makes every big project better!” 😜</i>
-</p>
+## 🤝 Let's Connect
 
+[![GitHub](https://img.shields.io/badge/GitHub-susmandyy-E63946?style=for-the-badge&logo=github)](https://github.com/susmandyy)
