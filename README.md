@@ -1,125 +1,91 @@
 
-<h1 align="center">🐺 MANDAR MADKE | THE NORTH</h1>
+
+<h1 align="center">🖍️ HEY! I'M MANDAR MADKE 👋</h1>
+<h3 align="center">A developer who loves building things — Shinchan style! 😜</h3>
 
 <p align="center">
-  <img src="./assets/winter-banner.jpg"
-       width="100%"
-       alt="Winterfell Banner"/>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=24&duration=3000&pause=1000&color=7DB9E8&center=true&vCenter=true&width=650&lines=Welcome+to+my+realm;Developer+%7C+Problem+Solver;Building+the+future%2C+one+commit+at+a+time;The+North+Remembers." alt="Typing animation"/>
-</p>
-
-<p align="center">
-  <b>⚔️ Developer | Technology Explorer | Lifelong Learner ⚔️</b>
+  <img src="https://readme-typing-svg.demolab.com?font=Comic+Neue&weight=700&size=24&duration=2800&pause=900&color=FF6B35&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Building+cool+things+with+code;Learning%2C+creating%2C+and+improving;Keep+coding+and+stay+curious!" alt="Typing animation" />
 </p>
 
 ---
 
+## 👦 About Me
+
+Hi, I'm **Mandar Madke**!
+
+- 💻 Interested in software development and emerging technologies.
+- 🚀 I enjoy turning ideas into practical projects.
+- 🌱 Always learning, experimenting, and improving.
+- 🎯 My goal: build useful technology and become a better developer.
+- 😄 Life motto: Work hard, have fun, and keep creating!
 
 ---
 
-## 🏰 ABOUT THE LORD OF THE NORTH
+## 🛠️ Technologies I've Used
 
-Greetings, traveller!
-
-I'm **Mandar Madke**, a developer passionate about technology, software development, artificial intelligence, and solving real-world problems.
-
-Like the North, I believe in discipline, persistence, loyalty, and continuous improvement.
-
-
-- 🌱 Currently learning: Python, AI, Machine Learning and Web Development
-- 💻 Interested in: Software Development, Data Science and AI
-- ⚔️ Mission: Building meaningful projects and becoming a better engineer.
-- ❄️ Motto: The North Remembers.
+<p>
+  <img src="https://skillicons.dev/icons?i=python,flask,react,vite,nextjs,ts,js,html,css,tailwind,sqlite,mysql,git,github" alt="Technologies used in my projects" />
+</p>
 
 ---
 
-## 🐉 THE DRAGONSTONE ARSENAL
+## 🚀 My Projects
 
-### ⚔️ Programming Languages
+### 🌿 [AirGuard](https://github.com/susmandyy/airguard-app)
+An air-quality monitoring and exposure recommendation prototype for Indian cities. Includes AQI information, trend estimates, maps, and an exposure planner.
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,cpp,js,html,css,mysql](https://skillicons.dev/icons?i=python,java,cpp,js,html,css,mysql)" />
-\</p>
+**Tech:** Python · Flask · Chart.js · Leaflet · SQLite
 
-### 🛠️ Development Tools
+### 🛡️ [SatyaScan](https://github.com/susmandyy/Satyascan)
+An AI-powered packaging-label compliance project focused on India's Legal Metrology (Packaged Commodities) Rules, 2011.
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,figma,jupyter](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,jupyter)" />
-\</p>
+### ✂️ [Snipzy](https://github.com/susmandyy/snipzy-pre-launch)
+A pre-launch landing page for an AI tool that helps creators find the best moments in long gaming streams and videos for Shorts and Reels.
 
-### 🧠 Frameworks & Technologies
+**Tech:** Next.js · TypeScript · Tailwind CSS · Framer Motion
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nodejs,flask,fastapi,tensorflow,mongodb](https://skillicons.dev/icons?i=react,nodejs,flask,fastapi,tensorflow,mongodb)" />
-\</p>
+### 💰 [PaisaPal](https://github.com/susmandyy/PaisaPal)
+A personal expense-tracker prototype designed with college students in India in mind.
 
-### 📊 Data Science & Artificial Intelligence
-
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- Machine Learning
-- Artificial Intelligence
+**Tech:** React · Vite · Tailwind CSS
 
 ---
 
-## ⚔️ THE KINGDOMS I'VE BUILT
+## 📚 More Repositories
 
-Here are some of my projects and experiments.
-
-| Project                                                | Description                                    | Technology     |
-| ------------------------------------------------------ | ---------------------------------------------- | -------------- |
-| [AIR-GUARD](https://github.com/susmandyy/airguard-app) | Air quality monitoring and related application | Python         |
-| Project 02                                             | Add your project description                   | Add technology |
-| Project 03                                             | Add your project description                   | Add technology |
+- [Library AI Assistant](https://github.com/susmandyy/Library-AI-Assistant)
+- [Krishi Seva](https://github.com/susmandyy/krishi-seva)
+- [Eds- — Academic Resources](https://github.com/susmandyy/Eds-)
+- [Portfolio](https://github.com/susmandyy/PORTFOLIO)
 
 ---
 
-## 📜 THE MAESTER'S RECORDS
+## 📊 My GitHub
 
-### GitHub Statistics
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=susmandyy&show_icons=true&theme=vue-dark&hide_border=true" width="48%" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=susmandyy&layout=compact&theme=vue-dark&hide_border=true" width="48%" alt="Most used languages" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=susmandyy&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=susmandyy\&show_icons=true\&theme=tokyonight\&hide_border=true)" width="48%" alt="GitHub Statistics"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=susmandyy&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=susmandyy\&layout=compact\&theme=tokyonight\&hide_border=true)" width="48%" alt="Most Used Languages"/>
-\</p>
-
-### Contribution Streak
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=susmandyy&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=susmandyy\&theme=tokyonight\&hide_border=true)" width="70%" alt="GitHub Contribution Streak"/> \</p>
-
-### Contribution Activity
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=susmandyy&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=susmandyy\&theme=tokyo-night\&hide_border=true)" width="100%" alt="Contribution Activity Graph"/>
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=susmandyy&theme=vue-dark&hide_border=true" width="70%" alt="GitHub contribution streak" />
+</p>
 
 ---
 
-## ❄️ BEYOND THE WALL
+## 🤝 Let's Connect!
 
-Always exploring new technologies, improving my skills, and taking on new challenges.
+<p align="center">
+  <a href="https://github.com/susmandyy">
+    <img src="https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+  </a>
+</p>
 
-**The journey continues. Every commit builds the kingdom.**
+<p align="center">
+  <b>🌟 Keep learning. Keep building. Keep smiling! 🌟</b>
+</p>
 
----
+<p align="center">
+  <i>“A little fun makes every big project better!” 😜</i>
+</p>
 
-## 🤝 JOIN THE GREAT COUNCIL
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/susmandyy](https://github.com/susmandyy)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
-
-\<p align="center">
-&#x20; \<i>"Winter is Coming. But so is the next commit."\</i>
-\</p>
-
-\<p align="center">
-&#x20; 🐺 THE NORTH REMEMBERS 🐺
-\</p>
