@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Projects Mission Icon">
+  <rect width="64" height="64" rx="14" fill="#0B1020" stroke="#FACC15" stroke-width="2" />
+  <path d="M 32 10 C 42 18, 44 30, 40 42 L 24 42 C 20 30, 22 18, 32 10 Z" fill="#EF4444" stroke="#F8FAFC" stroke-width="2" />
+  <circle cx="32" cy="26" r="5" fill="#67E8F9" stroke="#0F172A" stroke-width="2" />
+  <path d="M 24 34 L 16 42 L 24 42 Z" fill="#A855F7" />
+  <path d="M 40 34 L 48 42 L 40 42 Z" fill="#A855F7" />
+  <path d="M 27 42 L 32 54 L 37 42 Z" fill="#FACC15" />
+</svg>

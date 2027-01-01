@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Skills Console Icon">
+  <rect width="64" height="64" rx="14" fill="#0B1020" stroke="#A855F7" stroke-width="2" />
+  <rect x="12" y="14" width="40" height="36" rx="6" fill="#0F172A" stroke="#22D3EE" stroke-width="2" />
+  <path d="M 24 27 L 19 32 L 24 37" fill="none" stroke="#FACC15" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 40 27 L 45 32 L 40 37" fill="none" stroke="#22D3EE" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="34" y1="24" x2="30" y2="40" stroke="#EF4444" stroke-width="2.5" stroke-linecap="round" />
+</svg>
