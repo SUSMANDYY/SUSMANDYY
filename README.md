@@ -130,6 +130,12 @@ tasks:
 
 <br /><br />
 
-<sub>Built with deep-space vibes by <strong>Mandar Madke (@susmandyy)</strong> • No crewmates were ejected in the making of this README.</sub>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3200&pause=1400&color=FACC15&center=true&vCenter=true&width=720&lines=EMERGENCY+MEETING%3A+THANKS+FOR+VISITING+MY+PROFILE.;STAR+A+REPO+IF+YOU+FOUND+IT+USEFUL+%E2%9C%A8;STAY+CURIOUS.+BUILD+COOL+THINGS.+NO+IMPOSTORS." alt="Closing Message" />
+
+<br />
+
+<img src="https://img.shields.io/badge/MADE_BY-MANDAR_MADKE-EF4444?style=flat-square&labelColor=0B1020" alt="Made by Mandar Madke" />
+<img src="https://img.shields.io/badge/MODE-ALWAYS_LEARNING-22D3EE?style=flat-square&labelColor=0B1020" alt="Always Learning" />
+<img src="https://img.shields.io/badge/SHIPPED_WITH-COFFEE_%26_CODE-A855F7?style=flat-square&labelColor=0B1020" alt="Shipped with coffee and code" />
 
 </div>
