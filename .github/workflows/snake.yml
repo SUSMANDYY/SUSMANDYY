@@ -1,19 +1,33 @@
-name: Snake
+name: Generate Contribution Snake
+
 on:
   schedule:
+    # Runs once every day at 00:00 UTC
     - cron: "0 0 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+
 permissions:
   contents: write
+
 jobs:
-  snake:
+  generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+
     steps:
-      - uses: Platane/snk/svg-only@v3
+      - name: Generate github-contribution-grid-snake.svg
+        uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: dist/snake.svg?color_snake=#E63946&color_dots=#FFF1CC,#FFD60A,#FFB703,#FB8500,#E85D04
-      - uses: crazy-max/ghaction-github-pages@v4
+          github_user_name: susmandyy
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#EF4444&color_dots=#161B22,#0E4429,#006D32,#22D3EE,#FACC15
+
+      - name: Push snake SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
