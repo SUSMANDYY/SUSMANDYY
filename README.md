@@ -8,49 +8,19 @@
 
 <img src="divider.svg" width="100%" alt="">
 
-## 🖍️ About Me
-
-- 🎓 Second-year B.Tech Data Science student at MIT Academy of Engineering, Pune
-- 🌱 Learning Python, AI, Machine Learning and Web Development
-- 🎯 Interested in software development, data science and AI
+<img src="about.svg" width="100%" alt="About me: second-year B.Tech Data Science student at MIT AoE, Pune, who loves AI, data and software">
 
 <img src="divider.svg" width="100%" alt="">
 
-## 🎒 My Toolbox
+<img src="skills.svg" width="100%" alt="Toolbox: Python, Flask, SQLite, Chart.js, Leaflet, Git. Learning: Python, AI, Machine Learning, Web Development">
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=py" alt="py">
-
-**Frameworks and libraries**
-
-<img src="https://skillicons.dev/icons?i=flask" alt="flask">
-Chart.js · Leaflet
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github" alt="git,github">
-
-**Database**
-
-<img src="https://skillicons.dev/icons?i=sqlite" alt="sqlite">
-
-**AI and Data Science**
-
-NumPy · Pandas · Matplotlib · Machine Learning
+**Also in my data kit:** NumPy · Pandas · Matplotlib
 
 <img src="divider.svg" width="100%" alt="">
 
-## 🚀 Featured Projects
+<img src="projects.svg" width="100%" alt="My projects">
 
-| | Project |
-|:-:|---|
-| 🌬️ | [**AirGuard**](https://github.com/susmandyy/airguard-app) |
-| 🔍 | [**SatyaScan**](https://github.com/susmandyy/Satyascan) |
-| ✂️ | [**Snipzy**](https://github.com/susmandyy/snipzy-pre-launch) |
-| 💰 | [**PaisaPal**](https://github.com/susmandyy/PaisaPal) |
-| 📚 | [**Library AI Assistant**](https://github.com/susmandyy/Library-AI-Assistant) |
-| 🌾 | [**Krishi Seva**](https://github.com/susmandyy/krishi-seva) |
+**Open a mission:** [AirGuard](https://github.com/susmandyy/airguard-app) · [SatyaScan](https://github.com/susmandyy/Satyascan) · [Snipzy](https://github.com/susmandyy/snipzy-pre-launch) · [PaisaPal](https://github.com/susmandyy/PaisaPal) · [Library AI](https://github.com/susmandyy/Library-AI-Assistant) · [Krishi Seva](https://github.com/susmandyy/krishi-seva)
 
 **AirGuard** is an air-quality monitoring and exposure recommendation prototype for Indian cities.
 
